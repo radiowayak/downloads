@@ -27,7 +27,7 @@
 
 ## ملاحظة لمستخدمي Windows
 
-المُثبّت غير موقّع حاليًا بشهادة تجارية، فلو ظهرت رسالة **Windows protected your PC**:
+المثبت غير موقّع حاليًا بشهادة تجارية، فلو ظهرت رسالة **Windows protected your PC**:
 1. اضغط **More info**.
 2. اضغط **Run anyway**.
 
